@@ -1,0 +1,46 @@
+download:CHAI_PWS_DRAFT.mp4
+download:Spoon Track.mp4
+download:EHR Buddy.mp4
+download:Somatech Victory Speech_Edited-VEED.mp4
+download:from calls to conversations_capt.mp4
+download:Meetup Chuck Meloy_Insta.mp4
+extract:CHAI_PWS_DRAFT.mp4
+extract:EHR Buddy.mp4
+extract:from calls to conversations_capt.mp4
+extract:Meetup Chuck Meloy_Insta.mp4
+extract:Somatech Victory Speech_Edited-VEED.mp4
+extract:Spoon Track.mp4
+download:Innovation and Leadership Takeaways-VEED.mp4
+download:Highlights of Aggies Invent-VEED.mp4
+download:Aggie Pitch Coaching with Chris Westfall.mp4download:2025 Aggie Pitch Coaching with Chris Westfall.mp4
+extract:2025 Aggie Pitch Coaching with Chris Westfall.mp4
+extract:Highlights of Aggies Invent-VEED.mp4
+extract:Innovation and Leadership Takeaways-VEED.mp4
+transcribe:2025 Aggie Pitch Coaching with Chris Westfall.mp4.mp3
+transcribe:CHAI_PWS_DRAFT.mp4.mp3
+transcribe:EHR Buddy.mp4.mp3
+transcribe:from calls to conversations_capt.mp4.mp3
+transcribe:Highlights of Aggies Invent-VEED.mp4.mp3
+transcribe:Innovation and Leadership Takeaways-VEED.mp4.mp3
+transcribe:Meetup Chuck Meloy_Insta.mp4.mp3
+transcribe:Somatech Victory Speech_Edited-VEED.mp4.mp3
+transcribe:Spoon Track.mp4.mp3
+seo:2025 Aggie Pitch Coaching with Chris Westfall.mp4.mp3.txt
+seo:CHAI_PWS_DRAFT.mp4.mp3.txt
+seo:EHR Buddy.mp4.mp3.txt
+seo:from calls to conversations_capt.mp4.mp3.txt
+seo:Highlights of Aggies Invent-VEED.mp4.mp3.txt
+seo:Innovation and Leadership Takeaways-VEED.mp4.mp3.txt
+seo:Meetup Chuck Meloy_Insta.mp4.mp3.txt
+seo:Somatech Victory Speech_Edited-VEED.mp4.mp3.txt
+seo:Spoon Track.mp4.mp3.txt
+payload:2025 Aggie Pitch Coaching with Chris Westfall.mp4.mp3.txt.txt
+payload:CHAI_PWS_DRAFT.mp4.mp3.txt.txt
+payload:EHR Buddy.mp4.mp3.txt.txt
+payload:from calls to conversations_capt.mp4.mp3.txt.txt
+payload:Highlights of Aggies Invent-VEED.mp4.mp3.txt.txt
+payload:Innovation and Leadership Takeaways-VEED.mp4.mp3.txt.txt
+payload:Meetup Chuck Meloy_Insta.mp4.mp3.txt.txt
+payload:Somatech Victory Speech_Edited-VEED.mp4.mp3.txt.txt
+payload:Spoon Track.mp4.mp3.txt.txt
+download:2025 Aggie Pitch Coaching with Chris Westfall.mp4

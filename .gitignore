@@ -2,3 +2,31 @@
 .env.local
 *.mp3
 *.MP4
+*.mp4
+
+# OAuth credentials
+config/client_secrets.json
+auth/token.json
+
+# Data directories
+data/videos/
+data/audio/
+data/transcriptions/
+data/outputs/
+data/json_outputs/
+data/payload_outputs/
+data/debug_raw/
+data/.upload_quota.json
+
+# Legacy directories
+videos/
+audio/
+transcriptions/
+outputs/
+json_outputs/
+payload_outputs/
+debug_raw/
+
+# Python
+__pycache__/
+*.pyc

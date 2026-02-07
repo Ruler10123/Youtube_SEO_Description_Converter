@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developers.google.com)",
+      "WebSearch",
+      "Bash(python -c:*)",
+      "Bash(python main.py:*)",
+      "Bash(python -m py_compile:*)"
+    ]
+  }
+}
